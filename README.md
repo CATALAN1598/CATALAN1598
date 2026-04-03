@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# 👋 Hi, I'm cam sae
+# 👋 Hi, I'm Leks
 
 💻 Linux System & Network Engineer 
 📍 France, Paris road to Nantes  
