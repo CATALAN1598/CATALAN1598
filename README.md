@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 📍 France, Paris road to Nantes  
 
 ## 🚀 About Me
-I'm a system and network engineer with a strong Linux background, currently transitioning into DevOps. I enjoy working on infrastructure, automation, and improving system reliability. My goal is to bridge the gap between development and operations by building scalable, automated, and resilient environments.
+I'm a system and network engineer with a strong Linux background, currently transitioning into DevOps. I enjoy working on infrastructure, automation, and improving system reliability. My goal is to bridge the gap between development and operations by building scalable, automated and resilient environments.
 
 ## 🛠️ Skills & Technologies
 - **Systems:** Linux (Ubuntu, Debian, RHEL)
